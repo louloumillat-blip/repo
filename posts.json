@@ -1005,6 +1005,965 @@
       "caption": "What happens between classes? 📚\n\nEvery student gets a personal workbook:\n✅ Exercises that unlock when you get 100%\n✅ Reading where you tap a word to save it\n✅ Every session saved: plan, homework, corrections\n\nالتعلم ما كيوقفش بعد الحصة 💬\n\n📩 Practical English for adults (A1 → C1), online & in Agadir. Message me on WhatsApp, link in bio.\n\n#learnenglish #englishmorocco #speakenglish #englishtips #englishclasses #agadir #morocco #anglais #تعلم_الانجليزية #الانجليزية",
       "timezone": "Africa/Casablanca",
       "note": "Unscheduled: waiting for 3 workbook screenshots."
+    },
+    {
+      "id": "2026-12-10-mistakes-2",
+      "date": "2026-12-10",
+      "time": "10:00",
+      "format": "carousel",
+      "kicker": "COMMON MISTAKES",
+      "slides": [
+        {
+          "type": "cover",
+          "title": "5 more mistakes",
+          "titleAccent": "to stop today",
+          "ar": "5 أخطاء أخرى",
+          "footer": "Save it · Check yourself",
+          "id": "01"
+        },
+        {
+          "type": "mistake",
+          "n": 1,
+          "wrong": "People is friendly here.",
+          "right": "People are friendly here.",
+          "why": "people = plural → are.",
+          "ar": "people جمع، كنقولو are",
+          "id": "02"
+        },
+        {
+          "type": "mistake",
+          "n": 2,
+          "wrong": "I didn't went to work.",
+          "right": "I didn't go to work.",
+          "why": "didn't + base verb (go, not went).",
+          "ar": "بعد didn't الفعل كيبقى عادي",
+          "id": "03"
+        },
+        {
+          "type": "mistake",
+          "n": 3,
+          "wrong": "He said me the answer.",
+          "right": "He told me the answer.",
+          "why": "tell someone · say something.",
+          "ar": "tell + شخص · say + شي حاجة",
+          "id": "04"
+        },
+        {
+          "type": "mistake",
+          "n": 4,
+          "wrong": "She married with Omar.",
+          "right": "She married Omar.",
+          "why": "marry someone, no \"with\".",
+          "ar": "ما كنقولوش with",
+          "id": "05"
+        },
+        {
+          "type": "mistake",
+          "n": 5,
+          "wrong": "Can you make a photo?",
+          "right": "Can you take a photo?",
+          "why": "take a photo, not make.",
+          "ar": "take a photo ماشي make",
+          "id": "06"
+        },
+        {
+          "type": "cta",
+          "title": "How many",
+          "titleAccent": "did you get right?",
+          "ar": "شحال من وحدة كنتي كتغلط فيها؟",
+          "body": "Comment the number. We fix mistakes like these with real practice in class.",
+          "meta": "Adults · A1 → C1 · Online & in Agadir",
+          "phone": "06 46 96 50 61",
+          "id": "07"
+        }
+      ],
+      "caption": "5 more mistakes to stop today ❌\n\n1. People is → People are\n2. I didn't went → I didn't go\n3. He said me → He told me\n4. She married with Omar → She married Omar\n5. Make a photo → Take a photo\n\nWhich one did you make? Comment the number 👇\n\n📩 Practical English for adults (A1 → C1), online & in Agadir. Message me on WhatsApp, link in bio.\n\n#learnenglish #englishmorocco #speakenglish #englishtips #englishclasses #agadir #morocco #anglais #تعلم_الانجليزية #الانجليزية",
+      "timezone": "Africa/Casablanca"
+    },
+    {
+      "id": "2026-12-11-quiz-doesnt",
+      "date": "2026-12-11",
+      "time": "10:00",
+      "format": "single",
+      "kicker": "QUICK QUIZ",
+      "slides": [
+        {
+          "type": "quiz",
+          "question": "Which one is correct?",
+          "options": [
+            "She don't like coffee.",
+            "She doesn't like coffee.",
+            "She not like coffee."
+          ],
+          "footer": "Answer in the comments 👇",
+          "ar": "شمن جملة صحيحة؟",
+          "id": "01"
+        }
+      ],
+      "caption": "Quick quiz 🧠 Which one is correct? A, B or C?\nجاوب فالتعليقات 👇 The answer is in my story tomorrow.\n\n📩 Practical English for adults (A1 → C1), online & in Agadir. Message me on WhatsApp, link in bio.\n\n#learnenglish #englishmorocco #speakenglish #englishtips #englishclasses #agadir #morocco #anglais #تعلم_الانجليزية #الانجليزية",
+      "timezone": "Africa/Casablanca"
+    },
+    {
+      "id": "2026-12-12-doctor",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "format": "carousel",
+      "kicker": "AT THE DOCTOR",
+      "slides": [
+        {
+          "type": "cover",
+          "title": "At the doctor:",
+          "titleAccent": "8 sentences you need",
+          "ar": "8 جمل عند الطبيب",
+          "footer": "Save it · You'll need it one day",
+          "id": "01"
+        },
+        {
+          "type": "list",
+          "title": "Explaining the problem",
+          "items": [
+            [
+              "I don't feel well.",
+              "ما كنحسش براسي مزيان."
+            ],
+            [
+              "I have a headache.",
+              "عندي صداع الراس."
+            ],
+            [
+              "My back hurts.",
+              "ضهري كيضرني."
+            ],
+            [
+              "I have a fever since yesterday.",
+              "عندي السخانة من البارح."
+            ]
+          ],
+          "id": "02"
+        },
+        {
+          "type": "list",
+          "title": "Asking questions",
+          "items": [
+            [
+              "Do I need to take medicine?",
+              "واش خاصني ناخد الدوا؟"
+            ],
+            [
+              "How many times a day?",
+              "شحال من مرة فالنهار؟"
+            ],
+            [
+              "Can I go to work?",
+              "واش نقدر نمشي للخدمة؟"
+            ],
+            [
+              "Do I need to come back?",
+              "واش خاصني نرجع؟"
+            ]
+          ],
+          "id": "03"
+        },
+        {
+          "type": "cta",
+          "title": "Health first,",
+          "titleAccent": "English second.",
+          "ar": "الصحة أولا، والإنجليزية من بعد",
+          "body": "Save these sentences for when you travel or work with foreigners.",
+          "meta": "Adults · A1 → C1 · Online & in Agadir",
+          "phone": "06 46 96 50 61",
+          "id": "04"
+        }
+      ],
+      "caption": "At the doctor 🩺 8 sentences you need:\n\n• I don't feel well.\n• I have a headache.\n• My back hurts.\n• I have a fever since yesterday.\n• Do I need to take medicine?\n• How many times a day?\n• Can I go to work?\n• Do I need to come back?\n\nSave it for when you need it 💬\n\n📩 Practical English for adults (A1 → C1), online & in Agadir. Message me on WhatsApp, link in bio.\n\n#learnenglish #englishmorocco #speakenglish #englishtips #englishclasses #agadir #morocco #anglais #تعلم_الانجليزية #الانجليزية",
+      "timezone": "Africa/Casablanca"
+    },
+    {
+      "id": "2026-12-13-supermarket",
+      "date": "2026-12-13",
+      "time": "18:00",
+      "format": "carousel",
+      "kicker": "SHOPPING",
+      "slides": [
+        {
+          "type": "cover",
+          "title": "At the supermarket:",
+          "titleAccent": "8 sentences",
+          "ar": "8 جمل فالسوبرمارشي",
+          "footer": "Save it · Use it this week",
+          "id": "01"
+        },
+        {
+          "type": "list",
+          "title": "Finding things",
+          "items": [
+            [
+              "Where can I find the milk?",
+              "فين نلقى الحليب؟"
+            ],
+            [
+              "Do you have bigger bags?",
+              "واش عندكم صاكات كبار؟"
+            ],
+            [
+              "Is this on sale?",
+              "واش هادي فيها التخفيض؟"
+            ],
+            [
+              "How much is this?",
+              "بشحال هادي؟"
+            ]
+          ],
+          "id": "02"
+        },
+        {
+          "type": "list",
+          "title": "At the checkout",
+          "items": [
+            [
+              "Can I pay by card?",
+              "واش نقدر نخلص بالكارط؟"
+            ],
+            [
+              "I don't need a bag, thanks.",
+              "ما محتاجش صاك، شكرا."
+            ],
+            [
+              "Can I have the receipt?",
+              "عطيني التيكي عافاك."
+            ],
+            [
+              "I think there's a mistake.",
+              "كنظن كاين شي غلط."
+            ]
+          ],
+          "id": "03"
+        },
+        {
+          "type": "cta",
+          "title": "Next time",
+          "titleAccent": "shop in English.",
+          "ar": "المرة الجاية، تقضى بالإنجليزية",
+          "body": "Practise these sentences out loud before you go.",
+          "meta": "Adults · A1 → C1 · Online & in Agadir",
+          "phone": "06 46 96 50 61",
+          "id": "04"
+        }
+      ],
+      "caption": "At the supermarket 🛒 8 sentences:\n\n• Where can I find the milk?\n• Do you have bigger bags?\n• Is this on sale?\n• How much is this?\n• Can I pay by card?\n• I don't need a bag, thanks.\n• Can I have the receipt?\n• I think there's a mistake.\n\nسجّل البوست 💬\n\n📩 Practical English for adults (A1 → C1), online & in Agadir. Message me on WhatsApp, link in bio.\n\n#learnenglish #englishmorocco #speakenglish #englishtips #englishclasses #agadir #morocco #anglais #تعلم_الانجليزية #الانجليزية",
+      "timezone": "Africa/Casablanca"
+    },
+    {
+      "id": "2026-12-14-past-ed",
+      "date": "2026-12-14",
+      "time": "10:00",
+      "format": "carousel",
+      "kicker": "GRAMMAR IN 1 MINUTE",
+      "slides": [
+        {
+          "type": "cover",
+          "title": "Past simple",
+          "titleAccent": "regular verbs (-ed)",
+          "ar": "الماضي: الأفعال المنتظمة",
+          "footer": "Save it · Do the quiz at the end",
+          "id": "01"
+        },
+        {
+          "type": "rule",
+          "title": "Add -ed",
+          "rows": [
+            [
+              "work",
+              "worked"
+            ],
+            [
+              "play",
+              "played"
+            ],
+            [
+              "live",
+              "lived (just -d)"
+            ],
+            [
+              "study",
+              "studied (y → ied)"
+            ],
+            [
+              "stop",
+              "stopped (double)"
+            ]
+          ],
+          "examples": [
+            "I worked late yesterday.",
+            "We lived in Fes in 2020."
+          ],
+          "id": "02"
+        },
+        {
+          "type": "rule",
+          "title": "3 sounds of -ed",
+          "rows": [
+            [
+              "/t/",
+              "worked · helped · watched"
+            ],
+            [
+              "/d/",
+              "played · called · lived"
+            ],
+            [
+              "/ɪd/",
+              "wanted · needed · started"
+            ]
+          ],
+          "examples": [
+            "/ɪd/ only after t or d."
+          ],
+          "id": "03"
+        },
+        {
+          "type": "quiz",
+          "question": "Write the past simple",
+          "lines": [
+            "1. I ___ (call) my mother last night.",
+            "2. She ___ (study) English yesterday.",
+            "3. They ___ (stop) the car."
+          ],
+          "footer": "Answers on the next slide →",
+          "id": "04"
+        },
+        {
+          "type": "answers",
+          "items": [
+            "1. called",
+            "2. studied",
+            "3. stopped"
+          ],
+          "id": "05"
+        },
+        {
+          "type": "cta",
+          "title": "What did you",
+          "titleAccent": "do yesterday?",
+          "ar": "آش درتي البارح؟",
+          "body": "Answer in the comments with one -ed verb. I'll correct you.",
+          "meta": "Adults · A1 → C1 · Online & in Agadir",
+          "phone": "06 46 96 50 61",
+          "id": "06"
+        }
+      ],
+      "caption": "Past simple with -ed in 1 minute ⏱️\n\nwork → worked · play → played\nlive → lived · study → studied · stop → stopped\n\n3 sounds: /t/ worked · /d/ played · /ɪd/ wanted\n\nWhat did you do yesterday? Answer with an -ed verb 👇\n\n📩 Practical English for adults (A1 → C1), online & in Agadir. Message me on WhatsApp, link in bio.\n\n#learnenglish #englishmorocco #speakenglish #englishtips #englishclasses #agadir #morocco #anglais #تعلم_الانجليزية #الانجليزية",
+      "timezone": "Africa/Casablanca"
+    },
+    {
+      "id": "2026-12-15-interview",
+      "date": "2026-12-15",
+      "time": "18:00",
+      "format": "carousel",
+      "kicker": "JOB INTERVIEW",
+      "slides": [
+        {
+          "type": "cover",
+          "title": "Job interview:",
+          "titleAccent": "5 answers to prepare",
+          "ar": "مقابلة العمل: 5 أجوبة",
+          "footer": "Save it before your next interview",
+          "id": "01"
+        },
+        {
+          "type": "phrase",
+          "n": 1,
+          "en": "I'm a hard-working and organised person.",
+          "use": "\"Tell me about yourself.\"",
+          "ar": "أنا شخص مجتهد ومنظم.",
+          "tip": "Give one example to prove it.",
+          "id": "02"
+        },
+        {
+          "type": "phrase",
+          "n": 2,
+          "en": "I have three years of experience in sales.",
+          "use": "\"What's your experience?\"",
+          "ar": "عندي 3 سنين ديال التجربة فالمبيعات.",
+          "tip": "have + number + years of experience.",
+          "id": "03"
+        },
+        {
+          "type": "phrase",
+          "n": 3,
+          "en": "I'm good at working in a team.",
+          "use": "\"What are your strengths?\"",
+          "ar": "كنعرف نخدم مع الفريق.",
+          "tip": "good at + verb-ing.",
+          "id": "04"
+        },
+        {
+          "type": "phrase",
+          "n": 4,
+          "en": "I want to grow and learn new skills.",
+          "use": "\"Why do you want this job?\"",
+          "ar": "بغيت نتطور ونتعلم مهارات جديدة.",
+          "tip": "Talk about the company too.",
+          "id": "05"
+        },
+        {
+          "type": "phrase",
+          "n": 5,
+          "en": "Thank you for your time.",
+          "use": "At the end of the interview.",
+          "ar": "شكرا على وقتكم.",
+          "tip": "Always end politely.",
+          "id": "06"
+        },
+        {
+          "type": "cta",
+          "title": "Interview soon?",
+          "titleAccent": "Let's practise together.",
+          "ar": "عندك مقابلة؟ نتدربو مع بعض",
+          "body": "In class we prepare real interviews: questions, answers and confidence.",
+          "meta": "Adults · A1 → C1 · Online & in Agadir",
+          "phone": "06 46 96 50 61",
+          "id": "07"
+        }
+      ],
+      "caption": "Job interview 💼 5 answers to prepare:\n\n1. I'm a hard-working and organised person.\n2. I have three years of experience in sales.\n3. I'm good at working in a team.\n4. I want to grow and learn new skills.\n5. Thank you for your time.\n\nعندك مقابلة قريبا؟ Save this 👇\n\n📩 Practical English for adults (A1 → C1), online & in Agadir. Message me on WhatsApp, link in bio.\n\n#learnenglish #englishmorocco #speakenglish #englishtips #englishclasses #agadir #morocco #anglais #تعلم_الانجليزية #الانجليزية",
+      "timezone": "Africa/Casablanca"
+    },
+    {
+      "id": "2026-12-16-quiz-irregular",
+      "date": "2026-12-16",
+      "time": "10:00",
+      "format": "carousel",
+      "kicker": "QUICK QUIZ",
+      "slides": [
+        {
+          "type": "cover",
+          "title": "Quiz:",
+          "titleAccent": "irregular verbs",
+          "ar": "الأفعال الشاذة",
+          "footer": "5 verbs · Can you get them all?",
+          "id": "01"
+        },
+        {
+          "type": "quiz",
+          "question": "Write the past simple",
+          "lines": [
+            "1. go → ___",
+            "2. eat → ___",
+            "3. buy → ___",
+            "4. see → ___",
+            "5. take → ___"
+          ],
+          "footer": "Answers on the next slide →",
+          "id": "02"
+        },
+        {
+          "type": "answers",
+          "items": [
+            "1. went",
+            "2. ate",
+            "3. bought",
+            "4. saw",
+            "5. took"
+          ],
+          "id": "03"
+        },
+        {
+          "type": "cta",
+          "title": "5 out of 5?",
+          "titleAccent": "Tell me in the comments.",
+          "ar": "شحال جبتي؟",
+          "body": "Learn the most common irregular verbs with real sentences in class.",
+          "meta": "Adults · A1 → C1 · Online & in Agadir",
+          "phone": "06 46 96 50 61",
+          "id": "04"
+        }
+      ],
+      "caption": "Quiz 🧠 irregular verbs!\n\ngo → ?\neat → ?\nbuy → ?\nsee → ?\ntake → ?\n\nAnswers on slide 3 👉 How many did you get? 👇\n\n📩 Practical English for adults (A1 → C1), online & in Agadir. Message me on WhatsApp, link in bio.\n\n#learnenglish #englishmorocco #speakenglish #englishtips #englishclasses #agadir #morocco #anglais #تعلم_الانجليزية #الانجليزية",
+      "timezone": "Africa/Casablanca"
+    },
+    {
+      "id": "2026-12-17-work-messages",
+      "date": "2026-12-17",
+      "time": "10:00",
+      "format": "carousel",
+      "kicker": "ENGLISH FOR WORK",
+      "slides": [
+        {
+          "type": "cover",
+          "title": "Messages to your boss:",
+          "titleAccent": "5 useful sentences",
+          "ar": "رسائل للمدير: 5 جمل",
+          "footer": "Save it · Use it on WhatsApp or email",
+          "id": "01"
+        },
+        {
+          "type": "phrase",
+          "n": 1,
+          "en": "I'm running late. I'll be there in 15 minutes.",
+          "use": "You are late.",
+          "ar": "غادي نتعطل شوية، غادي نوصل من دابا 15 دقيقة.",
+          "tip": "running late = I'm late.",
+          "id": "02"
+        },
+        {
+          "type": "phrase",
+          "n": 2,
+          "en": "I'm not feeling well today.",
+          "use": "You are sick.",
+          "ar": "ما كنحسش براسي مزيان اليوم.",
+          "tip": "Simple and polite.",
+          "id": "03"
+        },
+        {
+          "type": "phrase",
+          "n": 3,
+          "en": "Could we reschedule the meeting?",
+          "use": "Change the time of a meeting.",
+          "ar": "واش نقدرو نبدلو الوقت ديال الاجتماع؟",
+          "tip": "reschedule = change the date or time.",
+          "id": "04"
+        },
+        {
+          "type": "phrase",
+          "n": 4,
+          "en": "Please find the file attached.",
+          "use": "Send a document by email.",
+          "ar": "تلقاو الملف مرفق.",
+          "tip": "Very common in emails.",
+          "id": "05"
+        },
+        {
+          "type": "phrase",
+          "n": 5,
+          "en": "Thanks for your help!",
+          "use": "Thank a colleague.",
+          "ar": "شكرا على المساعدة!",
+          "tip": "Short and friendly.",
+          "id": "06"
+        },
+        {
+          "type": "cta",
+          "title": "Write it",
+          "titleAccent": "in English.",
+          "ar": "كتبها بالإنجليزية",
+          "body": "Try one of these in your next work message.",
+          "meta": "Adults · A1 → C1 · Online & in Agadir",
+          "phone": "06 46 96 50 61",
+          "id": "07"
+        }
+      ],
+      "caption": "Messages to your boss 📱 5 useful sentences:\n\n1. I'm running late. I'll be there in 15 minutes.\n2. I'm not feeling well today.\n3. Could we reschedule the meeting?\n4. Please find the file attached.\n5. Thanks for your help!\n\nSave it for work 💬\n\n📩 Practical English for adults (A1 → C1), online & in Agadir. Message me on WhatsApp, link in bio.\n\n#learnenglish #englishmorocco #speakenglish #englishtips #englishclasses #agadir #morocco #anglais #تعلم_الانجليزية #الانجليزية",
+      "timezone": "Africa/Casablanca"
+    },
+    {
+      "id": "2026-12-18-quiz-went",
+      "date": "2026-12-18",
+      "time": "10:00",
+      "format": "single",
+      "kicker": "QUICK QUIZ",
+      "slides": [
+        {
+          "type": "quiz",
+          "question": "I ___ to Marrakech last week.",
+          "options": [
+            "go",
+            "went",
+            "goed"
+          ],
+          "footer": "Answer in the comments 👇",
+          "ar": "عمّر الفراغ",
+          "id": "01"
+        }
+      ],
+      "caption": "Quick quiz 🧠 I ___ to Marrakech last week.\nA, B or C? جاوب فالتعليقات 👇\n\n📩 Practical English for adults (A1 → C1), online & in Agadir. Message me on WhatsApp, link in bio.\n\n#learnenglish #englishmorocco #speakenglish #englishtips #englishclasses #agadir #morocco #anglais #تعلم_الانجليزية #الانجليزية",
+      "timezone": "Africa/Casablanca"
+    },
+    {
+      "id": "2026-12-19-hotel",
+      "date": "2026-12-19",
+      "time": "18:00",
+      "format": "carousel",
+      "kicker": "TRAVEL",
+      "slides": [
+        {
+          "type": "cover",
+          "title": "At the hotel:",
+          "titleAccent": "8 sentences",
+          "ar": "8 جمل فالأوطيل",
+          "footer": "Save it for your next trip",
+          "id": "01"
+        },
+        {
+          "type": "list",
+          "title": "Checking in",
+          "items": [
+            [
+              "I have a reservation.",
+              "عندي حجز."
+            ],
+            [
+              "What time is check-out?",
+              "فوقاش خاصني نخرج؟"
+            ],
+            [
+              "Is breakfast included?",
+              "واش الفطور داخل؟"
+            ],
+            [
+              "What's the Wi-Fi password?",
+              "شنو هو الكود ديال الويفي؟"
+            ]
+          ],
+          "id": "02"
+        },
+        {
+          "type": "list",
+          "title": "During your stay",
+          "items": [
+            [
+              "The air conditioning doesn't work.",
+              "الكليماتيزور ما خدامش."
+            ],
+            [
+              "Can I have an extra towel?",
+              "عطيني فوطة زايدة عافاك."
+            ],
+            [
+              "Can you call a taxi for me?",
+              "واش تقدر تعيط ليا على طاكسي؟"
+            ],
+            [
+              "Can I leave my bags here?",
+              "واش نقدر نخلي الصاكات ديالي هنا؟"
+            ]
+          ],
+          "id": "03"
+        },
+        {
+          "type": "cta",
+          "title": "Next trip,",
+          "titleAccent": "speak with confidence.",
+          "ar": "السفر الجاي، تكلم بثقة",
+          "body": "Save this post and practise before you travel.",
+          "meta": "Adults · A1 → C1 · Online & in Agadir",
+          "phone": "06 46 96 50 61",
+          "id": "04"
+        }
+      ],
+      "caption": "At the hotel 🏨 8 sentences:\n\n• I have a reservation.\n• What time is check-out?\n• Is breakfast included?\n• What's the Wi-Fi password?\n• The air conditioning doesn't work.\n• Can I have an extra towel?\n• Can you call a taxi for me?\n• Can I leave my bags here?\n\nسجّلها قبل السفر الجاي 💬\n\n📩 Practical English for adults (A1 → C1), online & in Agadir. Message me on WhatsApp, link in bio.\n\n#learnenglish #englishmorocco #speakenglish #englishtips #englishclasses #agadir #morocco #anglais #تعلم_الانجليزية #الانجليزية",
+      "timezone": "Africa/Casablanca"
+    },
+    {
+      "id": "2026-12-20-weather",
+      "date": "2026-12-20",
+      "time": "18:00",
+      "format": "carousel",
+      "kicker": "VOCABULARY",
+      "slides": [
+        {
+          "type": "cover",
+          "title": "The weather:",
+          "titleAccent": "10 words",
+          "ar": "الطقس: 10 كلمات",
+          "footer": "Save it · Learn 5 today",
+          "id": "01"
+        },
+        {
+          "type": "list",
+          "title": "Today it's…",
+          "items": [
+            [
+              "sunny · It's sunny in Agadir.",
+              "مشمس"
+            ],
+            [
+              "cloudy · It's cloudy today.",
+              "مغيم"
+            ],
+            [
+              "rainy · It's rainy in Tangier.",
+              "ممطر"
+            ],
+            [
+              "windy · It's very windy.",
+              "فيه الريح"
+            ],
+            [
+              "foggy · It's foggy this morning.",
+              "فيه الضباب"
+            ]
+          ],
+          "id": "02"
+        },
+        {
+          "type": "list",
+          "title": "How does it feel?",
+          "items": [
+            [
+              "hot · It's hot in summer.",
+              "سخون"
+            ],
+            [
+              "cold · It's cold at night.",
+              "بارد"
+            ],
+            [
+              "freezing · It's freezing in Ifrane!",
+              "بارد بزاف"
+            ],
+            [
+              "warm · It's warm today.",
+              "دافي"
+            ],
+            [
+              "humid · It's humid near the sea.",
+              "رطب"
+            ]
+          ],
+          "id": "03"
+        },
+        {
+          "type": "cta",
+          "title": "How's the weather",
+          "titleAccent": "where you are?",
+          "ar": "كيداير الجو عندك؟",
+          "body": "Answer in the comments in English.",
+          "meta": "Adults · A1 → C1 · Online & in Agadir",
+          "phone": "06 46 96 50 61",
+          "id": "04"
+        }
+      ],
+      "caption": "The weather 🌤️ 10 words:\n\nsunny · cloudy · rainy · windy · foggy\nhot · cold · freezing · warm · humid\n\nHow's the weather where you are today? 👇\n\n📩 Practical English for adults (A1 → C1), online & in Agadir. Message me on WhatsApp, link in bio.\n\n#learnenglish #englishmorocco #speakenglish #englishtips #englishclasses #agadir #morocco #anglais #تعلم_الانجليزية #الانجليزية",
+      "timezone": "Africa/Casablanca"
+    },
+    {
+      "id": "2026-12-21-going-to",
+      "date": "2026-12-21",
+      "time": "10:00",
+      "format": "carousel",
+      "kicker": "GRAMMAR IN 1 MINUTE",
+      "slides": [
+        {
+          "type": "cover",
+          "title": "be going to",
+          "titleAccent": "for your plans",
+          "ar": "going to للخطط",
+          "footer": "Save it · Do the quiz at the end",
+          "id": "01"
+        },
+        {
+          "type": "rule",
+          "title": "am / is / are + going to + verb",
+          "rows": [
+            [
+              "I'm going to",
+              "travel next week."
+            ],
+            [
+              "She's going to",
+              "start a new job."
+            ],
+            [
+              "They're going to",
+              "buy a car."
+            ]
+          ],
+          "examples": [
+            "Use it for plans you already decided."
+          ],
+          "id": "02"
+        },
+        {
+          "type": "rule",
+          "title": "Negatives & questions",
+          "rows": [
+            [
+              "I'm not going to…",
+              "I'm not going to work on Sunday."
+            ],
+            [
+              "Are you going to…?",
+              "Are you going to study tonight?"
+            ]
+          ],
+          "id": "03"
+        },
+        {
+          "type": "quiz",
+          "question": "Complete with going to",
+          "lines": [
+            "1. We ___ visit Fes next month.",
+            "2. He ___ call you tomorrow.",
+            "3. ___ you ___ watch the match?"
+          ],
+          "footer": "Answers on the next slide →",
+          "id": "04"
+        },
+        {
+          "type": "answers",
+          "items": [
+            "1. are going to",
+            "2. is going to",
+            "3. Are … going to"
+          ],
+          "id": "05"
+        },
+        {
+          "type": "cta",
+          "title": "What are you",
+          "titleAccent": "going to do this weekend?",
+          "ar": "آش غادي دير هاد الويكاند؟",
+          "body": "Answer in the comments with going to.",
+          "meta": "Adults · A1 → C1 · Online & in Agadir",
+          "phone": "06 46 96 50 61",
+          "id": "06"
+        }
+      ],
+      "caption": "be going to for your plans 📅\n\nI'm going to travel next week.\nShe's going to start a new job.\nAre you going to study tonight?\n\nWhat are you going to do this weekend? 👇\n\n📩 Practical English for adults (A1 → C1), online & in Agadir. Message me on WhatsApp, link in bio.\n\n#learnenglish #englishmorocco #speakenglish #englishtips #englishclasses #agadir #morocco #anglais #تعلم_الانجليزية #الانجليزية",
+      "timezone": "Africa/Casablanca"
+    },
+    {
+      "id": "2026-12-22-mistakes-3",
+      "date": "2026-12-22",
+      "time": "18:00",
+      "format": "carousel",
+      "kicker": "COMMON MISTAKES",
+      "slides": [
+        {
+          "type": "cover",
+          "title": "Stop saying",
+          "titleAccent": "these 5 too",
+          "ar": "5 أخطاء أخرى بزاف",
+          "footer": "Save it · Check yourself",
+          "id": "01"
+        },
+        {
+          "type": "mistake",
+          "n": 1,
+          "wrong": "There is many people.",
+          "right": "There are many people.",
+          "why": "many people = plural → are.",
+          "ar": "مع الجمع كنقولو there are",
+          "id": "02"
+        },
+        {
+          "type": "mistake",
+          "n": 2,
+          "wrong": "I very like it.",
+          "right": "I like it very much.",
+          "why": "very much goes at the end.",
+          "ar": "very much كتجي فالأخير",
+          "id": "03"
+        },
+        {
+          "type": "mistake",
+          "n": 3,
+          "wrong": "I live here since 3 years.",
+          "right": "I've lived here for 3 years.",
+          "why": "for + a period of time.",
+          "ar": "for + مدة",
+          "id": "04"
+        },
+        {
+          "type": "mistake",
+          "n": 4,
+          "wrong": "Open the light.",
+          "right": "Turn on the light.",
+          "why": "turn on / turn off for lights and machines.",
+          "ar": "turn on ماشي open",
+          "id": "05"
+        },
+        {
+          "type": "mistake",
+          "n": 5,
+          "wrong": "Close the TV.",
+          "right": "Turn off the TV.",
+          "why": "turn off = stop a machine.",
+          "ar": "turn off ماشي close",
+          "id": "06"
+        },
+        {
+          "type": "cta",
+          "title": "Which one",
+          "titleAccent": "surprised you?",
+          "ar": "شمن وحدة فاجأتك؟",
+          "body": "Comment the number. Practise them with me in class.",
+          "meta": "Adults · A1 → C1 · Online & in Agadir",
+          "phone": "06 46 96 50 61",
+          "id": "07"
+        }
+      ],
+      "caption": "Stop saying these 5 too ❌\n\n1. There is many people → There are many people\n2. I very like it → I like it very much\n3. since 3 years → for 3 years\n4. Open the light → Turn on the light\n5. Close the TV → Turn off the TV\n\nWhich one surprised you? 👇\n\n📩 Practical English for adults (A1 → C1), online & in Agadir. Message me on WhatsApp, link in bio.\n\n#learnenglish #englishmorocco #speakenglish #englishtips #englishclasses #agadir #morocco #anglais #تعلم_الانجليزية #الانجليزية",
+      "timezone": "Africa/Casablanca"
+    },
+    {
+      "id": "2026-12-23-quiz-some-any",
+      "date": "2026-12-23",
+      "time": "10:00",
+      "format": "carousel",
+      "kicker": "QUICK QUIZ",
+      "slides": [
+        {
+          "type": "cover",
+          "title": "Quiz:",
+          "titleAccent": "some or any?",
+          "ar": "some ولا any؟",
+          "footer": "3 sentences · Can you get them all?",
+          "id": "01"
+        },
+        {
+          "type": "rule",
+          "title": "The rule",
+          "rows": [
+            [
+              "some",
+              "positive sentences"
+            ],
+            [
+              "any",
+              "negatives & questions"
+            ]
+          ],
+          "examples": [
+            "I have some friends in Rabat.",
+            "Do you have any questions?"
+          ],
+          "id": "02"
+        },
+        {
+          "type": "quiz",
+          "question": "some or any?",
+          "lines": [
+            "1. Is there ___ milk in the fridge?",
+            "2. I bought ___ bread.",
+            "3. We don't have ___ time."
+          ],
+          "footer": "Answers on the next slide →",
+          "id": "03"
+        },
+        {
+          "type": "answers",
+          "items": [
+            "1. any",
+            "2. some",
+            "3. any"
+          ],
+          "id": "04"
+        },
+        {
+          "type": "cta",
+          "title": "3 out of 3?",
+          "titleAccent": "Tell me in the comments.",
+          "ar": "شحال جبتي؟",
+          "body": "Practise more grammar with real situations in class.",
+          "meta": "Adults · A1 → C1 · Online & in Agadir",
+          "phone": "06 46 96 50 61",
+          "id": "05"
+        }
+      ],
+      "caption": "Quiz 🧠 some or any?\n\nsome → positive sentences\nany → negatives & questions\n\n1. Is there ___ milk in the fridge?\n2. I bought ___ bread.\n3. We don't have ___ time.\n\nAnswers on slide 4 👉 How many did you get? 👇\n\n📩 Practical English for adults (A1 → C1), online & in Agadir. Message me on WhatsApp, link in bio.\n\n#learnenglish #englishmorocco #speakenglish #englishtips #englishclasses #agadir #morocco #anglais #تعلم_الانجليزية #الانجليزية",
+      "timezone": "Africa/Casablanca"
     }
   ]
 }
